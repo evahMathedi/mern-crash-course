@@ -16,7 +16,7 @@ I wanted to learn JavaScript and build my own testing web pages and solve the pr
 
 ## How to Get Started
 1. Clone the repo
-   git clone '
+   git clone 'https://github.com/evahMathedi/mern-crash-course.git'
    cd the-project-name
 
 2. Install Node Dependencies
