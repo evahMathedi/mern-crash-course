@@ -1,11 +1,11 @@
 ## MERN Web Page
 
-This is a fill-stack JavaScript setup for building web applications, using four tools: Express.js, React, Node.js and MongoDB.
+A full-stack MERN e-commerce web application built specifically as a dedicated sandbox for QA test automation.
 
 <img width="1418" height="713" alt="image" src="https://github.com/user-attachments/assets/6952dec4-a662-4263-b72f-b22a8c5add4d" />
 
 ## Why I Built This
-I wanted to learn JavaScript and build my own testing web pages and solve the problem of security issues with automated tests on public websites.
+It simulates a product catalog management (adding and removing products) site. Providing a reliable, self-hosted alternative to flaky public demo sites.
 
 ## Built With
 * JavaScript
